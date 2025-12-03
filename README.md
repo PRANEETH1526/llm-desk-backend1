@@ -21,7 +21,7 @@ npm install
 # Start the server
 npm start
 
-# Development mode
+# Development mode (with auto-reload)
 npm run dev
 ```
 
